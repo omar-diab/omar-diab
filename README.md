@@ -1,144 +1,148 @@
-<br clear="both">
-
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Hey!%20👋%20I'm%20OMAR%20DIAB&fontSize=48&fontColor=FFFFFF&fontAlign=50&fontAlignY=45&desc=🎓%20Software%20Engineer%20•%20💻%20Web%20Developer%20•%20👨‍🏫%20Web%20Instructor&descSize=22&descAlign=50&descAlignY=78&theme=cobalt"/>
+
+# Hey there 👋🏻 I'm OMAR DIAB
+
+### Software Engineer · Full-Stack Developer
+
+Building scalable web applications, backend systems, and modern digital products.
+
+<br>
+
 </div>
 
-<br>
-
-<table>
-<tr>
-
-<td width="60%" valign="top">
-
-## 🔥 About Me
-
-- 🚀 Interested in **Full-Stack Development** & **AI Systems**
-- 💻 Passionate about building scalable web applications.
-- 🌱 Always learning new technologies.
-
-</td>
-
-<td width="40%" align="center">
-ME:
-  
-<br>
-<br>
-  
-<img
-height="220"
-src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmF0a3kwNXU4OTdlcXFmM3k3Y3B5aGdidGN0d2t0Mzdncml1bXlydiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oaDcc0LTCuIAiGYrzn/200.webp"/>
-
-</td>
-
-</tr>
-</table>
-
----
-
-# ⚡ Technologies
-
-### 🎨 Frontend
-
-<p>
-<img src="https://cdn.simpleicons.org/angular/DD0031" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="36"/>
-<img src="https://skillicons.dev/icons?i=tailwind" height="36"/>
-<img src="https://skillicons.dev/icons?i=bootstrap" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="36"/>
-<img src="https://cdn.simpleicons.org/gsap/88CE02" height="36"/>
-<img src="https://cdn.simpleicons.org/framer/0055FF" height="36"/>
-<img src="https://skillicons.dev/icons?i=vite" height="36"/>
-<img src="https://skillicons.dev/icons?i=threejs" height="36"/>
-</p>
-
-### ⚙️ Backend
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36"/>
-<img src="https://skillicons.dev/icons?i=nodejs" height="36"/>
-<img src="https://skillicons.dev/icons?i=express" height="36"/>
-<img src="https://cdn.simpleicons.org/fastapi/009688" height="36"/>
-<img src="https://cdn.simpleicons.org/dotnet/512BD4" height="36"/>
-<img src="https://skillicons.dev/icons?i=redis" height="36"/>
-<img src="https://skillicons.dev/icons?i=celery" height="36"/>
-</p>
-
-### 🗄️ Databases
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="36"/>
-<img src="https://skillicons.dev/icons?i=firebase" height="36"/>
-<img src="https://skillicons.dev/icons?i=prisma" height="36"/>
-</p>
-
-### 🛠️ Tools
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36"/>
-<img src="https://skillicons.dev/icons?i=vercel" height="36"/>
-<img src="https://skillicons.dev/icons?i=postman" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gulp/gulp-plain.svg" height="36"/>
-<img src="https://skillicons.dev/icons?i=pug" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="36"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36"/>
-</p>
-
 ---
 
 <table>
 <tr>
+<td width="65%" valign="top">
 
-<td width="60%" valign="top">
+## About
 
-## 💼 Experience
+I'm a Software Engineer focused on building modern, scalable, and user-centered digital products.
 
-#### 🧑‍💻 Front-End Developer Intern
-**e+plus**
+My experience spans **frontend development, backend engineering, full-stack applications, APIs, and AI-oriented systems**. I enjoy turning ideas and real-world problems into practical software and continuously expanding my engineering knowledge.
 
-#### 🧑‍💻 Full-Stack Developer Intern
-**3s-Hub**
-
-#### 👨‍🏫 Web Instructor
-**Sharvard Academy**
-
-#### 💻 Software Engineer
-**Rüzgar UAV Team**
-*TEKNOFEST International UAV Competition — Türkiye*
-
+I'm particularly interested in **full-stack development, system design, web technologies, and AI-powered applications**.
 
 </td>
 
-<td width="40%" valign="top">
+<td width="35%" valign="top">
 
-## 🌍 Languages
+## Languages
 
-| Language | Level |
-|----------|-------|
-| 🇸🇦 Arabic | Native |
-| 🇬🇧 English | Proficient |
+| Language     | Level        |
+| ------------ | ------------ |
+| 🇸🇦 Arabic  | Native       |
+| 🇬🇧 English | Proficient   |
 | 🇹🇷 Turkish | Intermediate |
-| 🇪🇸 Spanish | A1 |
+| 🇪🇸 Spanish | A1           |
+
+</td>
+</tr>
+</table>
+
+
+---
+
+## Experience
+
+💼 **Software Engineer**  
+🏢 *Rüzgar UAV Team* · *TEKNOFEST International UAV Competition · Türkiye*
+
+Worked as part of a software engineering team developing technology for an international UAV competition.
+
+💼 **Full-Stack Developer Intern**  
+🏢 *3S-Hub*
+
+Worked across frontend and backend development while contributing to full-stack web applications.
+
+💼 **Front-End Developer Intern**  
+🏢 *e+plus*
+
+Contributed to frontend development and modern web interfaces.
+
+💼 **Web Instructor**  
+🏢 *Sharvard Academy*
+
+Taught web development concepts and helped learners build practical web projects.
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## Tech Stack
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="36" alt="Next.js"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript"/>
+<img src="https://skillicons.dev/icons?i=tailwind" height="36" alt="Tailwind CSS"/>
+<img src="https://cdn.simpleicons.org/gsap/88CE02" height="36" alt="GSAP"/>
+<img src="https://cdn.simpleicons.org/python/3776AB" height="36" alt="Python"/>
+<img src="https://cdn.simpleicons.org/fastapi/009688" height="36" alt="FastAPI"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36" alt="MySQL"/>
+</p>
 
 </td>
 
+<td width="50%" valign="top">
+
+## Technologies I Use
+
+<p>
+<img src="https://cdn.simpleicons.org/angular/DD0031" height="36" alt="Angular"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="React"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36" alt="JavaScript"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36" alt="HTML5"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="CSS3"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="36" alt="Sass"/>
+<img src="https://skillicons.dev/icons?i=bootstrap" height="36" alt="Bootstrap"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="36" alt="Material UI"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="36" alt="Redux"/>
+<img src="https://cdn.simpleicons.org/framer/0055FF" height="36" alt="Framer Motion"/>
+<img src="https://skillicons.dev/icons?i=vite" height="36" alt="Vite"/>
+<img src="https://skillicons.dev/icons?i=threejs" height="36" alt="Three.js"/>
+<img src="https://skillicons.dev/icons?i=pug" height="36" alt="Pug"/>
+<img src="https://skillicons.dev/icons?i=nodejs" height="36" alt="Node.js"/>
+<img src="https://skillicons.dev/icons?i=express" height="36" alt="Express"/>
+<img src="https://skillicons.dev/icons?i=redis" height="36" alt="Redis"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="PostgreSQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="36" alt="MongoDB"/>
+<img src="https://skillicons.dev/icons?i=firebase" height="36" alt="Firebase"/>
+<img src="https://skillicons.dev/icons?i=prisma" height="36" alt="Prisma"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36" alt="GitHub"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36" alt="Docker"/>
+<img src="https://skillicons.dev/icons?i=vercel" height="36" alt="Vercel"/>
+<img src="https://skillicons.dev/icons?i=postman" height="36" alt="Postman"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="36" alt="Jest"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gulp/gulp-plain.svg" height="36" alt="Gulp"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="36" alt="Canva"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++"/>
+</p>
+
+</td>
 </tr>
 </table>
+
 
 ---
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&text=💡%20The%20only%20time%20we%20truly%20own%20is%20the%20present.&fontSize=26&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&animation=fadeIn&theme=cobalt"/>
+
+### Let's Build Something Meaningful
+
+Interested in software engineering, innovative products, and building technology that solves real-world problems.
+
+<br>
+
+<a href="https://www.linkedin.com/in/omardiab1">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="28" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;
+<a href="mailto:omar.i.s.diab@gmail.com">
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" height="28" alt="Email"/>
+</a>
+
 </div>
