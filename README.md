@@ -46,8 +46,10 @@ I'm particularly interested in **full-stack development, system design, web tech
 
 ## Experience
 
-💼 Full-Stack Developer
+💼 **Full-Stack Developer**
 🏢 *Wisal* · Türkiye
+
+Worked across frontend and backend development while contributing to full-stack web applications.
 
 💼 **Software Engineer**  
 🏢 *Rüzgar UAV Team* · *TEKNOFEST International UAV Competition · Türkiye*
