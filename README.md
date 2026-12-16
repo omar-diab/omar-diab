@@ -47,7 +47,7 @@ I'm particularly interested in **full-stack development, system design, web tech
 ## Experience
 
 💼 **Full-Stack Developer**
-🏢 *Wisal* · Türkiye
+🏢 *Wisal*
 
 Worked across frontend and backend development while contributing to full-stack web applications.
 
